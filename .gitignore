@@ -1,0 +1,15 @@
+# Per-machine overrides
+local.conf
+
+# Large offline ML models & shader caches
+models/
+cache/
+
+# Runtime history, watch-later state, and scratch files
+memo-history.jsonl
+watch_later/
+*.log
+*.tmp
+*.bak
+__pycache__/
+.DS_Store
